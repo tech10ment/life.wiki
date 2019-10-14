@@ -1,0 +1,1 @@
+ImproLife, AKA Project life is focused to help species of the earth to improve, educate and maintain the earth in a better fashion. The project is initially focused on cities which has the capability to expand its a ripple in the whole world and create a fashion to follow motive among the people. 
